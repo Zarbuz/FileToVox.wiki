@@ -1,6 +1,6 @@
 # What is FileToVox ? 
 
-FileToVox is a console program which allow you to convert a file into a vox file (Magicavoxel). This program is developed only by Zarbuz. For any help request, please contact @Zarbuz on the MagicaVoxelCommunity (MVC) Discord server: https://discord.gg/dwJnc6QbFx 
+FileToVox is a console program which allow you to convert a file into a vox file (Magicavoxel). This program is developed only by Zarbuz. For any help request, please contact @Zarbuz on the [https://discord.gg/dwJnc6QbFx](MagicaVoxelCommunity Discord server)
 
 Please leave the "Issues" tab for the bug report or request for new features.
 
